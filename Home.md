@@ -11,8 +11,8 @@ Data is currently under experimental development. We are solving all sorts of fi
 * Nodes can process first part of the json response
 * Nodes can not yet process payload of the json response
 
-Yo can keep track of developments here:<br/>
-http://wiki.webhuis.nl/index.php/Data
-http://wiki.webhuis.nl/index.php/Cfengine3_Messaging<br/>
+Yo can keep track of developments here:
+* http://wiki.webhuis.nl/index.php/Data
+* http://wiki.webhuis.nl/index.php/Cfengine3_Messaging<br/>
 The code can be found here:<br/>
 https://github.com/Webhuis/CFEngine-Roadshow/tree/hnvk-20151028/policies
