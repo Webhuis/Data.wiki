@@ -1,0 +1,16 @@
+Welcome to the Data wiki!
+
+Data is currently under experimental development. We are solving all sorts of first time probllems and blockers that have to be solved. Status now
+* Nodes are able to send out valid json massages
+* Daemonized listener is able to receive json messages
+* Listener is connected to Postgresql database
+* Listener performs database actions from incoming json messages
+* Listener responds with valid json messages
+* Nodes receive json messages from Listener
+* Nodes create CFEngine data type from json response
+* Nodes can process first part of the json response
+* Nodes can not yet process payload of the json response
+
+Yo can keep track of developments here:
+http://wiki.webhuis.nl/index.php/Data#Nagios
+http://wiki.webhuis.nl/index.php/Cfengine3_Messaging
