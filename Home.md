@@ -14,6 +14,7 @@ Data is currently under experimental development. We are solving all sorts of fi
 You can keep track of developments here:
 * http://wiki.webhuis.nl/index.php/Data
 * http://wiki.webhuis.nl/index.php/Cfengine3_Messaging
+* https://groups.google.com/forum/#!topic/help-cfengine/1072YPZamzE
 
 The code can be found here:<br/>
 https://github.com/Webhuis/CFEngine-Roadshow/tree/hnvk-20151028/policies
